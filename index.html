@@ -6,7 +6,17 @@
   <meta name="theme-color" content="#0B0F17">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>UI Toolkit Design System Showcase</title>
+  <title>Unity UI Toolkit Design System, live demo | Exceptionly</title>
+  <meta name="description" content="A drop-in design system for Unity 6 UI Toolkit: 42 components, 121 icons, themes, on flat screens and in world space. Free, MIT. Try every component in your browser.">
+  <link rel="canonical" href="https://exceptionly.com/open-source/unity-ui-toolkit-design-system/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Exceptionly">
+  <meta property="og:title" content="Unity UI Toolkit Design System, live demo">
+  <meta property="og:description" content="A drop-in design system for Unity 6 UI Toolkit: 42 components, 121 icons, themes, on flat screens and in world space. Free, MIT. Try every component in your browser.">
+  <meta property="og:url" content="https://sinanata.github.io/unity-ui-toolkit-design-system/">
+  <meta property="og:image" content="https://exceptionly.com/art/card-ui-toolkit.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@exceptionly">
   <style>
     * { box-sizing: border-box; }
     html, body {
@@ -54,6 +64,14 @@
       text-transform: uppercase;
       color: #A1A7B3;
       margin: 0 0 24px 0;
+    }
+    #loading-tagline {
+      font-size: 11px;
+      color: #677085;
+      margin: 0 0 28px 0;
+      max-width: 420px;
+      text-align: center;
+      line-height: 1.5;
     }
     #loading-bar {
       position: relative;
@@ -111,14 +129,16 @@
 </div>
 
 <div id="loading">
-  <h1>UI Toolkit Design System Showcase</h1>
+  <h1>Unity UI Toolkit Design System</h1>
+  <div id="loading-tagline">42 components, 121 icons and themes for Unity 6 UI Toolkit. Free, MIT.</div>
   <div id="loading-bar"><div id="loading-fill"></div></div>
   <div id="loading-pct">0%</div>
 </div>
 
 <div id="ribbon">
-  Built for <a href="https://leapoflegends.com" target="_blank" rel="noopener">Leap of Legends</a>
-  · <a href="https://github.com/sinanata/unity-ui-toolkit-design-system" target="_blank" rel="noopener">repo</a>
+  Made by <a href="https://exceptionly.com/open-source/unity-ui-toolkit-design-system/" target="_blank" rel="noopener">Exceptionly</a>
+  · used in <a href="https://leapoflegends.com/" target="_blank" rel="noopener">Leap of Legends</a>
+  · <a href="https://github.com/sinanata/unity-ui-toolkit-design-system" target="_blank" rel="noopener">GitHub</a>
 </div>
 
 <script src="Build/WebGL.loader.js?v=20260807-102449"></script>
@@ -172,7 +192,7 @@
     setTimeout(() => loadingEl.remove(), 280);
   })
   .catch((message) => {
-    pctEl.textContent = "Failed to load.";
+    pctEl.textContent = "This demo needs WebGL 2.";
     pctEl.style.color = "#EF4444";
     console.error(message);
   });
