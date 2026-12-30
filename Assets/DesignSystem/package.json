@@ -8,6 +8,10 @@
   "dependencies": {
     "com.unity.modules.unitywebrequest": "1.0.0"
   },
+  "author": {
+    "name": "Exceptionly",
+    "url": "https://exceptionly.com/"
+  },
   "documentationUrl": "https://github.com/sinanata/unity-ui-toolkit-design-system",
   "changelogUrl": "https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/CHANGELOG.md",
   "licensesUrl": "https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/LICENSE",

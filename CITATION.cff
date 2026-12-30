@@ -11,9 +11,10 @@ type: software
 authors:
   - given-names: Sinan
     family-names: Ata
-    website: "https://x.com/sinanata"
+    website: "https://sinanata.com/"
+    affiliation: "Exceptionly"
 repository-code: "https://github.com/sinanata/unity-ui-toolkit-design-system"
-url: "https://sinanata.github.io/unity-ui-toolkit-design-system/"
+url: "https://exceptionly.com/open-source/unity-ui-toolkit-design-system/"
 license: MIT
 version: "1.6.0"
 date-released: "2026-10-22"

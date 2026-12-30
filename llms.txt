@@ -23,11 +23,14 @@ Materials (Unity 6000.5+, the whole `DesignSystem.Runtime.Fx` namespace is behin
 ## Source of truth (read these to use classes correctly)
 - [DesignTokens.uss](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Resources/UI/Styles/DesignSystem/DesignTokens.uss): every color, spacing, radius, and motion token.
 - [DesignSystem.uss](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Resources/UI/Styles/DesignSystem/DesignSystem.uss): the master stylesheet that `@import`s the layers in order.
-- [DesignSystemShowcase.uxml](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Resources/UI/Styles/DesignSystem/DesignSystemShowcase.uxml): every class rendered in at least one state, with its expected DOM.
-- [DesignSystemRuntimeBase.cs](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Runtime/DesignSystemRuntimeBase.cs): the auto-attaching runtime (toggle knobs, spinner rotation, skeleton shimmer, drag and drop).
+- [DesignSystemShowcase.uxml](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/Showcase/Resources/DesignSystemShowcase.uxml): every class rendered in at least one state, with its expected DOM.
+- [DesignSystemBehaviourBase.cs](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Runtime/Behaviour/DesignSystemBehaviourBase.cs): the auto-attaching runtime (toggle knobs, spinner rotation, skeleton shimmer, drag and drop).
 
 ## Live demo
 - [Interactive web showcase](https://sinanata.github.io/unity-ui-toolkit-design-system/): all 36 sections, flat and world-space, day and night, click a component to copy its class list. Fetch any Google Font live, walk the 100-900 weight ramp, and read a language-availability table across seventeen scripts including Arabic and Hebrew right-to-left.
 
-## Optional
-- [Leap of Legends](https://leapoflegends.com): the shipping cross-platform game this system was built for and is battle-tested in.
+## Who makes it
+- [Exceptionly](https://exceptionly.com/open-source/unity-ui-toolkit-design-system/): the indie game studio behind this package. The page says in short what it does and what it doesn't, and runs the demo.
+- [Sinan Ata](https://sinanata.com/): its author, founder of Exceptionly.
+- [Leap of Legends](https://leapoflegends.com): the shipping cross-platform game this was built for and is battle-tested in.
+- [Geometry TD](https://geometrytd.com): the second game of ours that uses it.

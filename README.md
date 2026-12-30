@@ -1,6 +1,7 @@
 # Unity UI Toolkit Design System
 
 [![Unity](https://img.shields.io/badge/Unity-6000.0%2B-black?logo=unity&logoColor=white)](https://unity.com)
+[![By Exceptionly](https://img.shields.io/badge/by-Exceptionly-FF2A17)](https://exceptionly.com/open-source/unity-ui-toolkit-design-system/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Live demo](https://img.shields.io/badge/demo-live-22C55E)](https://sinanata.github.io/unity-ui-toolkit-design-system/)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -9,8 +10,8 @@
 A drop-in **design system for Unity 6 UI Toolkit** (UIDocument/PanelRenderer + UXML + USS). Tokens, components, icons, mobile responsiveness, and a runtime helper — all themed dark, all keyboard-and-touch-ready, all editable from one stylesheet. Works both on flat screens and, on Unity 6000.5+, in world space: the same components render on 3D surfaces, and the live showcase ships a walkable world-space gallery to prove it. Open-sourced as part of a small giving-back set of Unity tools — alongside the [Voronoi mesh fracturer](https://github.com/sinanata/unity-mesh-fracture), the [3D-to-sprite baker](https://github.com/sinanata/unity-3d-to-sprite-baker), the [prefab-thumbnail renderer](https://github.com/sinanata/unity-prefab-thumbnail-renderer), and the [cross-platform build orchestrator](https://github.com/sinanata/unity-cross-platform-local-build-orchestrator).
 
 <blockquote>
-<a href="https://store.steampowered.com/app/2269500/"><img src="docs/leap-of-legends-icon.png" align="left" width="70" height="70" alt="Leap of Legends"></a>
-Built for and battle-tested in <strong><a href="https://leapoflegends.com">Leap of Legends</a></strong>, a cross-platform multiplayer game now live with full cross-play across Steam, iOS, and Android. Every menu, HUD, lobby, and store screen in the game is built on this design system. Play now on <a href="https://store.steampowered.com/app/2269500/">Steam</a>, the <a href="https://apps.apple.com/us/app/leap-of-legends/id6761757484">App Store</a>, and <a href="https://play.google.com/store/apps/details?id=com.exceptionly.leapoflegends">Google Play</a>.
+<a href="https://exceptionly.com/open-source/unity-ui-toolkit-design-system/"><img src="docs/exceptionly.png" align="left" width="70" height="70" hspace="12" alt="Exceptionly"></a>
+Made by <strong><a href="https://exceptionly.com/">Exceptionly</a></strong>, an indie game studio, for its own games. Every menu, HUD, lobby and store screen in <strong><a href="https://leapoflegends.com/">Leap of Legends</a></strong> (free, with cross-play on <a href="https://store.steampowered.com/app/2269500/">Steam</a>, the <a href="https://apps.apple.com/us/app/leap-of-legends/id6761757484">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.exceptionly.leapoflegends">Google Play</a>) is built on it, and <strong><a href="https://geometrytd.com/">Geometry TD</a></strong> uses it, too. What it does, what it doesn't and the demo, on one page: <a href="https://exceptionly.com/open-source/unity-ui-toolkit-design-system/">exceptionly.com/open-source</a>.
 </blockquote>
 
 > **🎉 Our bug report became a Unity engine fix.** While putting GPU materials on world-space panels we traced a WebGL crash (`GfxDevice::CopyBufferRanges: range reads out of bounds`) to one line in Unity's UI geometry updater, [reported it with the root cause and a suggested fix](https://discussions.unity.com/t/webgl-6000-5-2f1-ui-toolkit-staged-updater-under-sizes-its-staging-buffer-copybufferranges-reads-out-of-bounds-on-large-single-frame-restyles/1731377), and shipped a build-machine patch in the meantime. Unity's UI Toolkit team took it as [**UUM-151098**](https://issuetracker.unity.com/issues/24430/webgl-crash-when-consolidated-range-is-larger-than-the-sum-of-individual-ranges) and fixed it in **Unity 6000.6.2f1** and **6000.7.0b1**, the way the report proposed. On those editors world-space materials just work in WebGL, no patch and no flag; on 6000.5 (Won't Fix upstream) [`Tools/UirStagingPatch`](Tools/UirStagingPatch/README.md) still has you covered. Thank you, Unity.
@@ -475,11 +476,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the naming convention, file-load orde
 
 ## Credits & support
 
-Made for **[Leap of Legends](https://leapoflegends.com)**, a cross-platform physics-heavy multiplayer game now live with cross-play on Steam, iOS, Android, and Mac. If this design system saved you time:
+Made by **[Exceptionly](https://exceptionly.com/)** and [Sinan Ata](https://sinanata.com/). We make games, and we [find game developers and AI engineers](https://exceptionly.com/talent/) for other teams. If this saved you time:
 
 - ⭐ Star the repo
-- 🎮 Play Leap of Legends: [Steam](https://store.steampowered.com/app/2269500/) · [App Store](https://apps.apple.com/us/app/leap-of-legends/id6761757484) · [Google Play](https://play.google.com/store/apps/details?id=com.exceptionly.leapoflegends)
+- 🎮 Play [Leap of Legends](https://leapoflegends.com/), free: [Steam](https://store.steampowered.com/app/2269500/) · [App Store](https://apps.apple.com/us/app/leap-of-legends/id6761757484) · [Google Play](https://play.google.com/store/apps/details?id=com.exceptionly.leapoflegends)
+- 🛰️ Or [Geometry TD](https://geometrytd.com/), tower defense on a starship you fly yourself: [Steam](https://store.steampowered.com/app/2451080/)
 - 🐦 Shout out [@sinanata](https://x.com/sinanata)
+
+Coming next: [City'n Stuff](https://cityandstuff.com/), a crime town in Unreal, and [How They Built the Great Wall](https://exceptionly.com/games/how-they-built-the-great-wall/), a comedy about stolen bricks. All our packages: [exceptionly.com/open-source](https://exceptionly.com/open-source/).
 
 ## Licence
 
@@ -487,6 +491,3 @@ MIT — see [LICENSE](LICENSE). Free for commercial use. No warranty.
 
 The 121 SVG icons under `Resources/Textures/Icons/` are released under the same MIT licence — use them in your own projects, ship them in commercial products, modify them freely.
 
----
-
-**[Leap of Legends](https://leapoflegends.com)** · physics · multiplayer · cross-platform · out now on Steam, the App Store, and Google Play · the UI you see in every screenshot was built with this system.
