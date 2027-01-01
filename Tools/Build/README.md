@@ -57,7 +57,7 @@ After the first `-Deploy` push:
 1. https://github.com/sinanata/unity-ui-toolkit-design-system → **Settings** → **Pages**.
 2. Source: **Deploy from a branch**.
 3. Branch: **`gh-pages`**, folder: **`/ (root)`**.
-4. Save. URL: https://sinanata.github.io/unity-ui-toolkit-design-system/
+4. Save. URL: https://open.exceptionly.com/unity-ui-toolkit-design-system/
 
 ## Files in this folder
 

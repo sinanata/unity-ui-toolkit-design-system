@@ -3,7 +3,7 @@
 [![Unity](https://img.shields.io/badge/Unity-6000.0%2B-black?logo=unity&logoColor=white)](https://unity.com)
 [![By Exceptionly](https://img.shields.io/badge/by-Exceptionly-FF2A17)](https://exceptionly.com/open-source/unity-ui-toolkit-design-system/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-live-22C55E)](https://sinanata.github.io/unity-ui-toolkit-design-system/)
+[![Live demo](https://img.shields.io/badge/demo-live-22C55E)](https://open.exceptionly.com/unity-ui-toolkit-design-system/)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Stars](https://img.shields.io/github/stars/sinanata/unity-ui-toolkit-design-system?logo=github)](https://github.com/sinanata/unity-ui-toolkit-design-system/stargazers)
 
@@ -42,9 +42,9 @@ Made by <strong><a href="https://exceptionly.com/">Exceptionly</a></strong>, an 
 
 ## Live showcase
 
-[![UI Toolkit Design System — interactive web showcase. Hover or tap to inspect, toggle day/night, click classes to copy.](docs/screenshots/design_system_showcase.gif)](https://sinanata.github.io/unity-ui-toolkit-design-system/)
+[![UI Toolkit Design System — interactive web showcase. Hover or tap to inspect, toggle day/night, click classes to copy.](docs/screenshots/design_system_showcase.gif)](https://open.exceptionly.com/unity-ui-toolkit-design-system/)
 
-**[Open the interactive web demo →](https://sinanata.github.io/unity-ui-toolkit-design-system/)** (click the gif, too)
+**[Open the interactive web demo →](https://open.exceptionly.com/unity-ui-toolkit-design-system/)** (click the gif, too)
 
 Hover (desktop) or tap (mobile) any component to surface its **selector chain** — every parent class on the way down to the leaf, plus the leaf's class list ready to copy. Click the classes line to copy to clipboard. Toggle day / night in the COLORS section header and the whole tree retheme over 240 ms via the var() cascade. Slim themed scrollbar throughout, mobile flip below 768 px.
 

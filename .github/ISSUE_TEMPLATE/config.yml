@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Live interactive showcase
-    url: https://sinanata.github.io/unity-ui-toolkit-design-system/
+    url: https://open.exceptionly.com/unity-ui-toolkit-design-system/
     about: Browse every component before filing. Click a component to copy its class list.
   - name: Contributing guide
     url: https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/CONTRIBUTING.md

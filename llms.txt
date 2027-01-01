@@ -27,7 +27,7 @@ Materials (Unity 6000.5+, the whole `DesignSystem.Runtime.Fx` namespace is behin
 - [DesignSystemBehaviourBase.cs](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Runtime/Behaviour/DesignSystemBehaviourBase.cs): the auto-attaching runtime (toggle knobs, spinner rotation, skeleton shimmer, drag and drop).
 
 ## Live demo
-- [Interactive web showcase](https://sinanata.github.io/unity-ui-toolkit-design-system/): all 36 sections, flat and world-space, day and night, click a component to copy its class list. Fetch any Google Font live, walk the 100-900 weight ramp, and read a language-availability table across seventeen scripts including Arabic and Hebrew right-to-left.
+- [Interactive web showcase](https://open.exceptionly.com/unity-ui-toolkit-design-system/): all 36 sections, flat and world-space, day and night, click a component to copy its class list. Fetch any Google Font live, walk the 100-900 weight ramp, and read a language-availability table across seventeen scripts including Arabic and Hebrew right-to-left.
 
 ## Who makes it
 - [Exceptionly](https://exceptionly.com/open-source/unity-ui-toolkit-design-system/): the indie game studio behind this package. The page says in short what it does and what it doesn't, and runs the demo.
