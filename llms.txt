@@ -19,6 +19,7 @@ Materials (Unity 6000.5+, the whole `DesignSystem.Runtime.Fx` namespace is behin
 - [Contributing](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/CONTRIBUTING.md): naming convention, file-load order, and PR checklist.
 - [Agent guide (AGENTS.md)](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/AGENTS.md): rules and commands for AI coding agents.
 - [Changelog](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/CHANGELOG.md): version history in Keep a Changelog format.
+- [CopyBufferRanges: range reads out of bounds](https://exceptionly.com/blog/unity-webgl-copybufferranges-range-reads-out-of-bounds/): the WebGL crash in Unity 6000.5 to 6000.6.1f1 in plain words, and what to do about it in every version of Unity.
 
 ## Source of truth (read these to use classes correctly)
 - [DesignTokens.uss](https://github.com/sinanata/unity-ui-toolkit-design-system/blob/main/Assets/DesignSystem/Resources/UI/Styles/DesignSystem/DesignTokens.uss): every color, spacing, radius, and motion token.

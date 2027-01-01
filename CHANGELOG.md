@@ -4,6 +4,16 @@ All notable changes to this project will be documented here.
 
 This project loosely follows [Semantic Versioning](https://semver.org/) and uses the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format.
 
+## [Unreleased]
+
+### Changed
+
+- **The live demo has a new address:** <https://open.exceptionly.com/unity-ui-toolkit-design-system/>. The old one on sinanata.github.io forwards there.
+- **The license names Exceptionly** instead of Leap of Legends, next to Sinan Ata. It is still MIT.
+- **`README.md`, `llms.txt` and the demo say who makes this package** and link to [its page](https://exceptionly.com/open-source/unity-ui-toolkit-design-system/). So does `package.json`, as its author.
+- **`README.md` names OpenUPM** as the fourth way to install the package. It has been there since July.
+- **The WebGL crash in plain words.** `README.md` and `llms.txt` link to [CopyBufferRanges: range reads out of bounds](https://exceptionly.com/blog/unity-webgl-copybufferranges-range-reads-out-of-bounds/): what goes wrong in Unity 6000.5 to 6000.6.1f1, and what to do in every version.
+
 ## [1.6.1] - 2026-11-11
 
 Entry-level phone GPUs pay for every pixel of procedural figure a material draws, and most of a material's cost is that figure. This release lets every material drop it on those GPUs and keep its form.

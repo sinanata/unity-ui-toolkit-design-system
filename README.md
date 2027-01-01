@@ -14,7 +14,7 @@ A drop-in **design system for Unity 6 UI Toolkit** (UIDocument/PanelRenderer + U
 Made by <strong><a href="https://exceptionly.com/">Exceptionly</a></strong>, an indie game studio, for its own games. Every menu, HUD, lobby and store screen in <strong><a href="https://leapoflegends.com/">Leap of Legends</a></strong> (free, with cross-play on <a href="https://store.steampowered.com/app/2269500/">Steam</a>, the <a href="https://apps.apple.com/us/app/leap-of-legends/id6761757484">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.exceptionly.leapoflegends">Google Play</a>) is built on it, and <strong><a href="https://geometrytd.com/">Geometry TD</a></strong> uses it, too. What it does, what it doesn't and the demo, on one page: <a href="https://exceptionly.com/open-source/unity-ui-toolkit-design-system/">exceptionly.com/open-source</a>.
 </blockquote>
 
-> **🎉 Our bug report became a Unity engine fix.** While putting GPU materials on world-space panels we traced a WebGL crash (`GfxDevice::CopyBufferRanges: range reads out of bounds`) to one line in Unity's UI geometry updater, [reported it with the root cause and a suggested fix](https://discussions.unity.com/t/webgl-6000-5-2f1-ui-toolkit-staged-updater-under-sizes-its-staging-buffer-copybufferranges-reads-out-of-bounds-on-large-single-frame-restyles/1731377), and shipped a build-machine patch in the meantime. Unity's UI Toolkit team took it as [**UUM-151098**](https://issuetracker.unity.com/issues/24430/webgl-crash-when-consolidated-range-is-larger-than-the-sum-of-individual-ranges) and fixed it in **Unity 6000.6.2f1** and **6000.7.0b1**, the way the report proposed. On those editors world-space materials just work in WebGL, no patch and no flag; on 6000.5 (Won't Fix upstream) [`Tools/UirStagingPatch`](Tools/UirStagingPatch/README.md) still has you covered. Thank you, Unity.
+> **🎉 Our bug report became a Unity engine fix.** While putting GPU materials on world-space panels we traced a WebGL crash (`GfxDevice::CopyBufferRanges: range reads out of bounds`) to one line in Unity's UI geometry updater, [reported it with the root cause and a suggested fix](https://discussions.unity.com/t/webgl-6000-5-2f1-ui-toolkit-staged-updater-under-sizes-its-staging-buffer-copybufferranges-reads-out-of-bounds-on-large-single-frame-restyles/1731377), and shipped a build-machine patch in the meantime. Unity's UI Toolkit team took it as [**UUM-151098**](https://issuetracker.unity.com/issues/24430/webgl-crash-when-consolidated-range-is-larger-than-the-sum-of-individual-ranges) and fixed it in **Unity 6000.6.2f1** and **6000.7.0b1**, the way the report proposed. What goes wrong and what to do in every version of Unity, in plain words: [CopyBufferRanges: range reads out of bounds](https://exceptionly.com/blog/unity-webgl-copybufferranges-range-reads-out-of-bounds/). On those editors world-space materials just work in WebGL, no patch and no flag; on 6000.5 (Won't Fix upstream) [`Tools/UirStagingPatch`](Tools/UirStagingPatch/README.md) still has you covered. Thank you, Unity.
 
 > **Using an AI coding assistant?** This repo ships an [`AGENTS.md`](AGENTS.md) and an [`llms.txt`](llms.txt) so Copilot, Cursor, Codex, and Claude Code use the `ds-` classes and tokens correctly instead of guessing.
 
@@ -186,6 +186,14 @@ Unity's Package Manager supports Git URLs directly. Add the design system as a p
   ```
 
 This installs the design system as an immutable package under `Packages/com.sinanata.designsystem/` — ideal for projects that prefer package-manager workflows and don't need to edit the system source.
+
+**Option D — from OpenUPM:**
+
+```bash
+openupm add com.sinanata.designsystem
+```
+
+New versions then show up in the Package Manager. The [package's page on OpenUPM](https://openupm.com/packages/com.sinanata.designsystem/) also has the way without the command line.
 
 After Unity reimports, every screen with a UIDocument can opt into the system by attaching the master stylesheet:
 
